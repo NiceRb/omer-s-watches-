@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Omer's Watches</title>
+  <meta name="description" content="Omer's Watches — Sports, Smart & Classic watches curated for style and performance.">
+  <style>
+    /* Simple, modern, minimal CSS */
+    :root{
+      --bg:#fbfcfd; --card:#ffffff; --accent:#0f62fe; --muted:#6b7280;
+      --radius:12px;
+      --shadow: 0 8px 24px rgba(15,98,254,0.06);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#0f172a;line-height:1.5}
+    .wrap{max-width:1000px;margin:0 auto;padding:24px}
+    header{display:flex;align-items:center;gap:16px;padding:18px 0}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#4aa1ff);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px;box-shadow:var(--shadow)}
+    h1{font-size:1.6rem;margin:0}
+    p.lead{margin:.25rem 0 0;color:var(--muted)}
+    nav{display:flex;gap:12px;margin-left:auto}
+    nav a{color:var(--accent);text-decoration:none;font-weight:600}
+
+    .hero{
+      margin-top:18px;
+      background:linear-gradient(180deg, rgba(15,98,254,0.05), transparent);
+      border-radius:12px;padding:22px;display:flex;gap:20px;align-items:center;
+    }
+    .hero .left{flex:1}
+    .hero h2{margin:0 0 6px}
+    .hero p{margin:0;color:var(--muted)}
+
+    /* grid */
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:20px}
+    @media (max-width:900px){ .grid{grid-template-columns:repeat(2,1fr)} }
+    @media (max-width:600px){ .grid{grid-template-columns:1fr} .hero{flex-direction:column;align-items:flex-start} nav{display:none} }
+
+    .card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
+    .card img{width:100%;height:160px;object-fit:cover;display:block}
+    .card .body{padding:14px;flex:1;display:flex;flex-direction:column;gap:8px}
+    .card h3{margin:0;font-size:1.05rem}
+    .card p{margin:0;color:var(--muted);font-size:.95rem}
+    .tag{display:inline-block;padding:6px 8px;border-radius:999px;background:#eef6ff;color:var(--accent);font-weight:600;font-size:.8rem}
+
+    .section-title{margin-top:30px;font-size:1.1rem;color:var(--accent)}
+    footer{margin-top:32px;padding:18px 0;color:var(--muted);text-align:center;font-size:.95rem}
+
+    /* small utilities */
+    .row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+    .muted{color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">O</div>
+      <div>
+        <h1>Omer's Watches</h1>
+        <p class="lead">Curated selection — sports, smart, and classic timepieces.</p>
+      </div>
+
+      <nav aria-label="Main navigation">
+        <a href="#sports">Sports</a>
+        <a href="#smart">Smart</a>
+        <a href="#classic">Classic</a>
+      </nav>
+    </header>
+
+    <section class="hero" aria-label="hero">
+      <div class="left">
+        <h2>Time for something exceptional</h2>
+        <p>Hand-picked watches for active days, connected life, and timeless style. Browse our top picks below.</p>
+      </div>
+      <div class="right row">
+        <div class="tag">Free local pickup</div>
+        <div class="muted">Open: Mon–Sat • 9:00–18:00</div>
+      </div>
+    </section>
+
+    <main>
+      <h3 id="sports" class="section-title">Sports Watches</h3>
+      <div class="grid" aria-live="polite">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?auto=format&fit=crop&w=800&q=60" alt="Rugged sports watch">
+          <div class="body">
+            <h3>Rugged Runner</h3>
+            <p class="muted">Durable, water-resistant sports watch with stopwatch & lap tracking.</p>
+            <div class="row" style="margin-top:auto">
+              <div class="muted">From AED 249</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1540339730106-82d37f164c35?auto=format&fit=crop&w=800&q=60" alt="Trail sports watch">
+          <div class="body">
+            <h3>Trail Pro</h3>
+            <p class="muted">GPS-enabled watch with long battery life for hikers and cyclists.</p>
+            <div class="row" style="margin-top:auto">
+              <div class="muted">From AED 399</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1541534401786-85331a0f9b32?auto=format&fit=crop&w=800&q=60" alt="Swim sports watch">
+          <div class="body">
+            <h3>SwimMaster</h3>
+            <p class="muted">Lightweight, fully waterproof watch optimized for swimming workouts.</p>
+            <div class="row" style="margin-top:auto">
+              <div class="muted">From AED 199</div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <h3 id="smart" class="section-title" style="margin-top:28px">Smart Watches</h3>
+      <div class="grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=800&q=60" alt="Smart watch with apps">
+          <div class="body">
+            <h3>Connect X</h3>
+            <p class="muted">Notifications, heart-rate monitor, app support — stay connected on the go.</p>
+            <div class="row" style="margin-top:auto">
+              <div class="muted">From AED 799</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519861531929-cc8f1a9f48f8?auto=format&fit=crop&w=800&q=60" alt="Stylish smart watch">
+          <div class="body">
+            <h3>Mini Smart</h3>
+            <p class="muted">Sleek design, fitness tracking and quick-charge battery for everyday use.</p>
+            <div class="row" style="margin-top:auto">
+              <div class="muted">From AED 549</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?auto=format&fit=crop&w=800&q=60" alt="Smartwatch classic style">
+          <div class="body">
+            <h3>Hybrid Smart</h3>
+            <p class="muted">Classic watch face with hidden smart features — the best of both worlds.</p>
+            <div class="row" style="margin-top:auto">
+              <div class="muted">From AED 649</div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <h3 id="classic" class="section-title" style="margin-top:28px">Classic Watches</h3>
+      <div class="grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=60" alt="Classic leather watch">
+          <div class="body">
+            <h3>Heritage Leather</h3>
+            <p class="muted">Timeless leather strap, minimalist dial — perfect for work and events.</p>
+            <div class="row" style="margin-top:auto">
+              <div class="muted">From AED 349</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?auto=format&fit=crop&w=800&q=60" alt="Gold classic watch">
+          <div class="body">
+            <h3>Golden Classic</h3>
+            <p class="muted">Elegant metal bracelet and a polished case for refined taste.</p>
+            <div class="row" style="margin-top:auto">
+              <div class="muted">From AED 999</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519741490417-4835b4f4022b?auto=format&fit=crop&w=800&q=60" alt="Minimalist watch">
+          <div class="body">
+            <h3>Minimal Steel</h3>
+            <p class="muted">Simple, durable stainless-steel watch with clean lines.</p>
+            <div class="row" style="margin-top:auto">
+              <div class="muted">From AED 279</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <footer>
+      <div style="max-width:760px;margin:0 auto">
+        <p style="margin:6px 0"><strong>Omer's Watches</strong> — curated timepieces for every lifestyle.</p>
+        <p class="muted" style="margin:0">Visit: Watch Street, Local City • Call: +971-555-123456 • Open: Mon–Sat 9:00–18:00</p>
+        <p style="margin-top:10px;font-size:.9rem;color:var(--muted)">This is a simple static demo site — no shopping checkout included.</p>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
